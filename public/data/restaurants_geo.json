@@ -24658,5 +24658,27 @@
       "밀면",
       "만두"
     ]
+  },
+  {
+    "name": "다이클로",
+    "address": "경북 포항시 북구 장량중앙로46번길 3-2",
+    "category": "일식",
+    "region": "경북",
+    "video_id": "UL3b7b4Sauk",
+    "video_title": "이사한 회사 최초 공개합니다🔥 직원들 앞에서 먹방하면 생기는 일..(Feat.박재범)",
+    "video_url": "https://www.youtube.com/watch?v=UL3b7b4Sauk",
+    "thumbnail": "https://i.ytimg.com/vi/UL3b7b4Sauk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZJx6aqgxWfEB66_pEzNI_fqXlFw",
+    "upload_date": "2026-11-26",
+    "lat": 36.090004,
+    "lng": 129.387195,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "054-727-1357",
+    "place_url": "http://place.map.kakao.com/366526787",
+    "kakao_category": "음식점 > 일식 > 백소정",
+    "menus": [
+      "회",
+      "백소정"
+    ]
   }
 ]
