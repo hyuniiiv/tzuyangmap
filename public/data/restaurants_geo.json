@@ -24680,5 +24680,31 @@
       "회",
       "백소정"
     ]
+  },
+  {
+    "name": "정선 시골집",
+    "address": "강원특별자치도 정선군 화암면 소금강로 1564",
+    "category": "기타",
+    "region": "기타",
+    "video_id": "Bi894dU5hN4",
+    "video_title": "시골 외딴 슈퍼에서 밥을..?😳 전메뉴 다 시켰더니 사장님 가족 모두가 놀라셨어요🤣",
+    "video_url": "https://www.youtube.com/watch?v=Bi894dU5hN4",
+    "thumbnail": "https://i.ytimg.com/vi/Bi894dU5hN4/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDQWLo22PxKcKNJ094v7JeFFbMz9g",
+    "upload_date": "2026-12-02",
+    "lat": 37.321995,
+    "lng": 128.813143,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "",
+    "kakao_category": "",
+    "menus": [
+      "보리밥, 메밀국죽, 콧등치기",
+      "보리밥",
+      "메밀국죽",
+      "콧등치기",
+      "장칼국수",
+      "비빔밥"
+    ]
   }
 ]
