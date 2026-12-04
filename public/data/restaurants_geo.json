@@ -24706,5 +24706,31 @@
       "장칼국수",
       "비빔밥"
     ]
+  },
+  {
+    "name": "고래사어묵",
+    "address": "부산 사하구 다산로 277",
+    "category": "분식",
+    "region": "부산",
+    "video_id": "lYMPQfDsPrY",
+    "video_title": "이렇게 큰 어묵탕은 처음이에요😱 대왕 솥뚜껑 꼬치어묵 몇개 먹었을까..?",
+    "video_url": "https://www.youtube.com/watch?v=lYMPQfDsPrY",
+    "thumbnail": "https://i.ytimg.com/vi/lYMPQfDsPrY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQiyUX5I6MVGu-hinGSrH_QOZk5Q",
+    "upload_date": "2026-12-04",
+    "lat": 35.077172,
+    "lng": 128.953843,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "http://place.map.kakao.com/471526541",
+    "kakao_category": "음식점 > 분식",
+    "menus": [
+      "어묵탕",
+      "어묵",
+      "떡볶이",
+      "호떡",
+      "호빵",
+      "군고구마"
+    ]
   }
 ]
