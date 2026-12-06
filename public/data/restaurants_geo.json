@@ -24732,5 +24732,26 @@
       "호빵",
       "군고구마"
     ]
+  },
+  {
+    "name": "정선참닭갈비",
+    "address": "강원특별자치도 정선군 정선읍 5일장길 27-11",
+    "category": "한식",
+    "region": "기타",
+    "video_id": "GOlSDaYazwg",
+    "video_title": "대왕 철판에 닭갈비 최대치로 시켰습니다🔥 일 중독 부부가 운영하는 정선 닭갈비 먹방",
+    "video_url": "https://www.youtube.com/watch?v=GOlSDaYazwg",
+    "thumbnail": "https://i.ytimg.com/vi/GOlSDaYazwg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAaw07RHg1aG4Z-peUxbw89Nf3nLA",
+    "upload_date": "2026-12-06",
+    "lat": 37.380842,
+    "lng": 128.663985,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "http://place.map.kakao.com/1389712890",
+    "kakao_category": "음식점 > 한식 > 육류,고기 > 닭요리",
+    "menus": [
+      "닭갈비"
+    ]
   }
 ]
