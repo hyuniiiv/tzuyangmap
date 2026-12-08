@@ -24753,5 +24753,27 @@
     "menus": [
       "닭갈비"
     ]
+  },
+  {
+    "name": "양동시장통닭 운암시장점",
+    "address": "전남광주통합특별시 북구 대자로 99-2",
+    "category": "치킨",
+    "region": "광주",
+    "video_id": "a9s-zMPlYlk",
+    "video_title": "시장 반찬가게에서 파김치와 짜파게티를..?😳 광주 양동시장 보쌈 홍어 동태탕 먹방",
+    "video_url": "https://www.youtube.com/watch?v=a9s-zMPlYlk",
+    "thumbnail": "https://i.ytimg.com/vi/a9s-zMPlYlk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgir6N3YBhjg6gQg4KgB&rs=AOn4CLAgK7dHq8XrKIgI3LA4_m4h_SRDAA&usqp=CBU",
+    "upload_date": "2026-12-08",
+    "lat": 35.173165,
+    "lng": 126.883502,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "062-511-9299",
+    "place_url": "http://place.map.kakao.com/11107971",
+    "kakao_category": "음식점 > 치킨",
+    "menus": [
+      "짜파게티",
+      "보쌈"
+    ]
   }
 ]
