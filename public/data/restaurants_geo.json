@@ -24775,5 +24775,30 @@
       "짜파게티",
       "보쌈"
     ]
+  },
+  {
+    "name": "노량진수산시장 청양수산1횟집",
+    "address": "서울 동작구 노들로 674",
+    "category": "해산물",
+    "region": "서울",
+    "video_id": "jX8yVyftmTc",
+    "video_title": "수산시장에서 대왕 킹크랩 해산물 8KG 먹었더니..😂 후식으로 킹크랩 라면과 볶음밥까지🔥",
+    "video_url": "https://www.youtube.com/watch?v=jX8yVyftmTc",
+    "thumbnail": "https://i.ytimg.com/vi/jX8yVyftmTc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCy0v_n3AONy1rPWdvK5wJWx3jBFA",
+    "upload_date": "2026-12-10",
+    "lat": 37.51461,
+    "lng": 126.938113,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "http://place.map.kakao.com/1391015599",
+    "kakao_category": "음식점 > 한식 > 해물,생선 > 회",
+    "menus": [
+      "킹크랩",
+      "킹크랩 라면",
+      "볶음밥",
+      "라면",
+      "회"
+    ]
   }
 ]
