@@ -24800,5 +24800,57 @@
       "라면",
       "회"
     ]
+  },
+  {
+    "name": "라면집 본점",
+    "address": "대구 달서구 서당로9길 40-4",
+    "category": "분식",
+    "region": "대구",
+    "video_id": "WT40vK2G6RY",
+    "video_title": "사장님도 매워서 못먹는다는 라면?!😳 대구 라면집에서 전메뉴를 주문했더니..🔥",
+    "video_url": "https://www.youtube.com/watch?v=WT40vK2G6RY",
+    "thumbnail": "https://i.ytimg.com/vi/WT40vK2G6RY/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCkFSVW4JKw4DVCVVSZeHIJjlB-5w",
+    "upload_date": "2026-12-14",
+    "lat": 35.856421,
+    "lng": 128.493496,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "053-581-3752",
+    "place_url": "http://place.map.kakao.com/26008556",
+    "kakao_category": "음식점 > 분식",
+    "menus": [
+      "매운 라면",
+      "어묵 라면",
+      "해물 라면",
+      "비빔 라면",
+      "냉 라면",
+      "매운 만두 라면"
+    ]
+  },
+  {
+    "name": "컬리",
+    "address": "서울특별시 강남구 테헤란로 133",
+    "category": "해산물",
+    "region": "서울",
+    "video_id": "-qhDIWZyxaE",
+    "video_title": "입사하면 100% 살찐다는 회사에 취직했습니다🤭 출근 첫날에 15개 메뉴를 먹으라고요..?",
+    "video_url": "https://www.youtube.com/watch?v=-qhDIWZyxaE",
+    "thumbnail": "https://i.ytimg.com/vi/-qhDIWZyxaE/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLDnnMa8IsHZEdUlr6dVTEeLSC7qxQ",
+    "upload_date": "2026-12-14",
+    "lat": 37.500151,
+    "lng": 127.033456,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "",
+    "kakao_category": "",
+    "menus": [
+      "기내식 라면",
+      "신의주 순댓국",
+      "차돌된찌",
+      "육즙교자",
+      "크림짬뽕",
+      "컬리만두"
+    ]
   }
 ]
