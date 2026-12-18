@@ -24852,5 +24852,31 @@
       "크림짬뽕",
       "컬리만두"
     ]
+  },
+  {
+    "name": "이삭손칼국수손만두수제돈까스",
+    "address": "서울 중구 청계천로 86",
+    "category": "면류",
+    "region": "서울",
+    "video_id": "F2UmjCxjmvg",
+    "video_title": "\"우리 음식 맛없는데...\" 전메뉴 5900원 식당은 어떨까?🤔 서울 한복판 10년째 같은가격?! 제육 돈까스 라면",
+    "video_url": "https://www.youtube.com/watch?v=F2UmjCxjmvg",
+    "thumbnail": "https://i.ytimg.com/vi/F2UmjCxjmvg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBzNBZr-IgtfzxlJprSR_RNpbNbiQ",
+    "upload_date": "2026-12-18",
+    "lat": 37.567544,
+    "lng": 126.986521,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "02-3789-5798",
+    "place_url": "http://place.map.kakao.com/1827059388",
+    "kakao_category": "음식점 > 한식 > 국수 > 칼국수",
+    "menus": [
+      "전메뉴 5900원",
+      "제육볶음",
+      "돈까스",
+      "라면",
+      "김치찌개",
+      "부대찌개"
+    ]
   }
 ]
