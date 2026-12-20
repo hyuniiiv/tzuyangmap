@@ -24878,5 +24878,28 @@
       "김치찌개",
       "부대찌개"
     ]
+  },
+  {
+    "name": "통영굴찜",
+    "address": "서울 영등포구 여의나루로 117",
+    "category": "한식",
+    "region": "서울",
+    "video_id": "FVpGl_E1tbI",
+    "video_title": "굴이 200개가 넘는다고요?!😱 사장님이 다 못먹을거 같대요.. 역대급 산더미 굴찜 굴라면 굴밥 먹방",
+    "video_url": "https://www.youtube.com/watch?v=FVpGl_E1tbI",
+    "thumbnail": "https://i.ytimg.com/vi/FVpGl_E1tbI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDJxDgCETy4yy8KALRIsnx5LJz7YA",
+    "upload_date": "2026-12-20",
+    "lat": 37.52623,
+    "lng": 126.931053,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "010-8770-3705",
+    "place_url": "http://place.map.kakao.com/117377026",
+    "kakao_category": "음식점 > 한식 > 해물,생선 > 굴,전복",
+    "menus": [
+      "굴찜",
+      "라면",
+      "전복"
+    ]
   }
 ]
