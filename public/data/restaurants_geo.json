@@ -24901,5 +24901,27 @@
       "라면",
       "전복"
     ]
+  },
+  {
+    "name": "코지하우스 평택죽백점",
+    "address": "경기 평택시 만세로 1698",
+    "category": "양식",
+    "region": "기타",
+    "video_id": "f5uqP-e24Es",
+    "video_title": "스테이크가 7000원..?!😳 매달 착한일까지 하는 스테이크집에 찾아갔습니다",
+    "video_url": "https://www.youtube.com/watch?v=f5uqP-e24Es",
+    "thumbnail": "https://i.ytimg.com/vi/f5uqP-e24Es/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCqnGG8Z543TMtu-r-EqRhaSdTFfw",
+    "upload_date": "2026-12-22",
+    "lat": 37.014927,
+    "lng": 127.113362,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "070-8887-9183",
+    "place_url": "http://place.map.kakao.com/1463578274",
+    "kakao_category": "음식점 > 양식 > 스테이크,립 > 코지하우스",
+    "menus": [
+      "스테이크",
+      "코지하우스"
+    ]
   }
 ]
