@@ -24923,5 +24923,27 @@
       "스테이크",
       "코지하우스"
     ]
+  },
+  {
+    "name": "가든즈",
+    "address": "서울 서초구 사임당로8길 13",
+    "category": "기타",
+    "region": "서울",
+    "video_id": "QcfMxdITDEw",
+    "video_title": "시골마을 경로당에 김장김치와 수육 먹으러 갔더니..🤣",
+    "video_url": "https://www.youtube.com/watch?v=QcfMxdITDEw",
+    "thumbnail": "https://i.ytimg.com/vi/QcfMxdITDEw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAY7McnOeL0fvojXwriOzRoVQ70zQ",
+    "upload_date": "2026-12-24",
+    "lat": 37.487909,
+    "lng": 127.015651,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "",
+    "kakao_category": "",
+    "menus": [
+      "김장김치와 수육",
+      "수육"
+    ]
   }
 ]
