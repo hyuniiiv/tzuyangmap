@@ -24945,5 +24945,28 @@
       "김장김치와 수육",
       "수육"
     ]
+  },
+  {
+    "name": "틈새라면 명동본점",
+    "address": "서울 중구 명동10길 19-10",
+    "category": "분식",
+    "region": "서울",
+    "video_id": "48W8mQQ7lTI",
+    "video_title": "틈새라면 본점에서 전메뉴 도전했습니다🔥 최고단계 매운맛은 얼마나 매울까..?🥵",
+    "video_url": "https://www.youtube.com/watch?v=48W8mQQ7lTI",
+    "thumbnail": "https://i.ytimg.com/vi/48W8mQQ7lTI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBDmCf_ehgFR186ga6P1fWiZyWHTA",
+    "upload_date": "2026-12-26",
+    "lat": 37.563029,
+    "lng": 126.985979,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "02-756-5477",
+    "place_url": "http://place.map.kakao.com/10904319",
+    "kakao_category": "음식점 > 분식 > 틈새라면",
+    "menus": [
+      "전메뉴 도전",
+      "라면",
+      "틈새라면"
+    ]
   }
 ]
