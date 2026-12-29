@@ -24968,5 +24968,27 @@
       "라면",
       "틈새라면"
     ]
+  },
+  {
+    "name": "이티떡볶이",
+    "address": "경북 경산시 중앙로 82",
+    "category": "분식",
+    "region": "기타",
+    "video_id": "uUKdnz0N7wM",
+    "video_title": "경산에 맛있는게 하나도 없다고요..??🤔 경산시장 떡볶이 비빔밥 쫀득감자 땅콩빵 호떡 먹방",
+    "video_url": "https://www.youtube.com/watch?v=uUKdnz0N7wM",
+    "thumbnail": "https://i.ytimg.com/vi/uUKdnz0N7wM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDG98BrGf5DpdXF-dTSUFzonbEJ6Q",
+    "upload_date": "2026-12-29",
+    "lat": 35.823223,
+    "lng": 128.73598,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "",
+    "kakao_category": "",
+    "menus": [
+      "떡볶이",
+      "빵"
+    ]
   }
 ]
