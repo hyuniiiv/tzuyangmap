@@ -24990,5 +24990,26 @@
       "떡볶이",
       "빵"
     ]
+  },
+  {
+    "name": "금문왕손짜장",
+    "address": "경북 상주시 계산8길 3",
+    "category": "중식",
+    "region": "기타",
+    "video_id": "RwnZIH1OTOM",
+    "video_title": "짜장면 5초컷 전설의 원조식신 vs 1000만 먹방 유튜버🔥 짜장면 대결의 승자는..?👊",
+    "video_url": "https://www.youtube.com/watch?v=RwnZIH1OTOM",
+    "thumbnail": "https://i.ytimg.com/vi/RwnZIH1OTOM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCiwjmZUEXUcyXLxJb_AzoOzgRx8w",
+    "upload_date": "2026-12-30",
+    "lat": 36.42409,
+    "lng": 128.173852,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "",
+    "place_url": "http://place.map.kakao.com/26461184",
+    "kakao_category": "음식점 > 중식 > 중국요리",
+    "menus": [
+      "짜장"
+    ]
   }
 ]
