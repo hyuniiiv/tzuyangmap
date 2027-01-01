@@ -25011,5 +25011,28 @@
     "menus": [
       "짜장"
     ]
+  },
+  {
+    "name": "호야분식",
+    "address": "전남광주통합특별시 광산구 수등로 280",
+    "category": "분식",
+    "region": "광주",
+    "video_id": "mdEkN-t7RR0",
+    "video_title": "떡볶이 2000원 탕수육 4000원?!😳 광주 상추튀김이 유명한 40년 전통 호야분식에서 전메뉴 시켰더니...",
+    "video_url": "https://www.youtube.com/watch?v=mdEkN-t7RR0",
+    "thumbnail": "https://i.ytimg.com/vi/mdEkN-t7RR0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCLsuI9JXMTo2Z1apNum-p_Ls7eYQ",
+    "upload_date": "2027-01-01",
+    "lat": 35.184633,
+    "lng": 126.83902,
+    "source": "auto_kakao",
+    "channel": "tzuyang",
+    "phone": "062-952-3482",
+    "place_url": "http://place.map.kakao.com/21363463",
+    "kakao_category": "음식점 > 분식",
+    "menus": [
+      "떡볶이",
+      "탕수육",
+      "상추튀김"
+    ]
   }
 ]
